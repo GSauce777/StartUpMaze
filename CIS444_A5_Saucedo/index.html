@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Totally Normal Maze Game</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <h1 id="status">Test Your Steady Hand!</h1>
+        <p id="level-indicator"></p>
+
+        <!-- Maze area injected by JS-->
+        <div id="maze-area"></div>
+
+        <button id="start-btn">START GAME</button>
+    </div>
+
+    <!-- RESTART overlay-->
+    <div id="restart-overlay" class="hidden"></div>
+
+    <!-- Black screen overlay-->
+    <div id="black-overlay" class="hidden">
+        <img src="img/applelogowhite.png" id="restart-logo" alt="Restart">
+    </div>
+
+    <!-- Component-based architecture-->
+    <script src="./js/Level.js"></script>
+    <script src="./js/JumpScare.js"></script>
+    <script src="./js/Game.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
